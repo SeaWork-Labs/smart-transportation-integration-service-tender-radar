@@ -1,0 +1,19 @@
+display_name: "智慧交通集成服务招投标商机雷达"
+display_name_en: "Smart Transportation Integration Service Tender Radar"
+short_description: "发现智慧交通集成服务商机，核验建设范围与子系统清单、路口与覆盖范围、软硬件与接口边界及验收指标"
+description: "查询以智慧交通集成服务（交通信号控制与路口系统集成、综合管控平台与指挥中心集成、智能感知与执法应用系统集成、集成配套基础设施与运维升级）为标的的招标、中标、意向与变更公告。按类别、地区、时间、金额筛选，输出清单；默认全国近30天第1页，分析默认近6个月采样。区分四类业务形态；仅写「智慧交通」「智能交通」而未披露是系统集成服务，还是单品设备货物、道路土建、交通设施货物、通用软件开发、运营服务或同词异义品类的，标「集成服务标的待核验」；未披露建设范围与子系统清单、路口与覆盖范围、软硬件与接口边界、通信与网络制式、数据接入与安全要求、工期与服务期、SLA与验收指标的标「集成范围待核验」。范围与工期以公告原文为准，不预设厂商与技术路线，不代为投标。排除单品设备与耗材货物采购、道路土建与市政工程、交通设施货物采购、通用软件开发与算法模型采购、公众移动通信套餐、通用办公IT与桌面运维、独立视频监控设备运维、通用GIS与测绘服务、车辆与装备整车采购、工程监理与造价咨询、智能网联测试认证、公共交通运营服务、环保监测与噪声治理工程。"
+default_prompt: "使用 $smart-transportation-integration-service-tender-radar 查找智慧交通集成服务商机，并依据公告核验建设范围与子系统清单、路口与覆盖范围、软硬件与接口边界、通信与网络制式、数据接入与安全要求、工期与验收指标。"
+examples_zh:
+  - "查全国近30天智慧交通集成服务项目的招标公告，先看第1页。"
+  - "核验这份智慧交通集成服务公告是否写明建设范围与子系统清单、路口与覆盖范围、软硬件与接口边界、通信与网络制式、数据接入与安全要求、工期与验收指标。"
+  - "分析近6个月智慧交通集成服务公告的地区分布，区分交通信号控制与路口集成、综合管控平台与指挥中心集成、智能感知与执法应用集成、集成配套基础设施与运维升级，说明样本范围与限制。"
+examples_en:
+  - "Find smart transportation integration service tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this smart transportation integration service tender states the scope and subsystem list, intersection coverage, software and hardware boundaries, interfaces, network modes, data access, security, schedule and acceptance criteria."
+  - "Analyze the regional distribution of smart transportation integration service notices over the last six months, separating signal control and intersection integration, management platforms and command centres, sensing and enforcement applications, and infrastructure with operations upgrades, and state the sample limits."
+interface:
+  display_name: "智慧交通集成服务招投标商机雷达"
+  short_description: "发现智慧交通集成服务商机，核验建设范围与子系统清单、路口与覆盖范围、软硬件与接口边界及验收指标"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $smart-transportation-integration-service-tender-radar 查找并核验智慧交通集成服务商机。"
